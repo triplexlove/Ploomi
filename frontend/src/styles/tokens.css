@@ -1,0 +1,271 @@
+:root {
+  /* 形状 */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;           /* 半径 = 高度的一半 */
+  --corner-style: squircle;       /* 连续曲率；见平台映射 */
+
+  /* 间距 */
+  --space-xxs: 2px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 20px;
+  --space-xxl: 24px;
+  --space-xxxl: 32px;
+  --gutter: 16px;
+  --float-inset: 12px;
+  --gap-in-turn: 8px;
+  --gap-between-turns: 24px;
+  --reading-width: 720px;
+  --floating-width: 696px;
+
+  /* 尺寸 */
+  --topbar-height: 56px;
+  --topbar-control: 44px;
+  --topbar-icon: 22px;
+  --composer-key: 36px;
+  --composer-key-gap: 6px;
+  --settings-row: 52px;
+  --settings-row-two-line: 64px;
+  --settings-icon-disc: 32px;
+  --settings-icon-glyph: 18px;
+  --button-min-height: 50px;
+  --hairline-width: 0.5px;
+
+  /* 字体 */
+  --font-sans: system-ui, -apple-system, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Noto Sans Mono CJK SC", monospace;
+  --weight-display: 300;
+  --weight-regular: 400;
+  --weight-title: 600;
+  --text-display: 300 28px/1.25 var(--font-sans);
+  --text-page-title: 600 22px/1.3 var(--font-sans);
+  --text-dialog-title: 600 20px/1.35 var(--font-sans);
+  --text-sheet-title: 600 18px/1.4 var(--font-sans);
+  --text-card-title: 600 16px/1.45 var(--font-sans);
+  --text-row-title: 600 14px/1.45 var(--font-sans);
+  --text-chat: 400 16px/1.65 var(--font-sans);
+  --text-body: 400 14px/1.55 var(--font-sans);
+  --text-caption: 400 12px/1.5 var(--font-sans);
+  --text-button: 600 14px/1.4 var(--font-sans);
+  --text-chip: 600 12px/1.35 var(--font-sans);
+  --text-timestamp: 400 11px/1.35 var(--font-sans);
+
+  /* 动效 */
+  --motion-press: 90ms;
+  --motion-glass-in: 120ms;
+  --motion-quick: 160ms;
+  --motion-standard: 240ms;
+  --motion-collapse: 280ms;
+  --motion-page: 300ms;
+  --motion-emphasized: 340ms;
+  --motion-sheet-in: 380ms;
+  --motion-sheet-out: 260ms;
+  --motion-slow: 480ms;
+  --motion-breath: 2400ms;
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-collapse: cubic-bezier(0.645, 0.045, 0.355, 1); /* ease-in-out cubic */
+  --ease-glide: cubic-bezier(0.32, 0.72, 0, 1);
+  /* 进场 / 退场用平台的 emphasized-decelerate / emphasized-accelerate */
+  --press-scale: 0.97;
+  --list-enter-rise: 8px;
+  --list-enter-stagger: 30ms;
+
+  /* 背景几何 */
+  --glow-primary-x: 92%;
+  --glow-primary-y: 0%;
+  --glow-primary-radius: 62%;     /* 相对最长边 */
+  --glow-secondary-x: 0%;
+  --glow-secondary-y: 100%;
+  --glow-secondary-radius: 55%;   /* 相对最长边 */
+
+  /* 玻璃通用 */
+  --glass-chrome-blur: 18px;      /* 高斯 σ */
+  --glass-sheet-blur: 24px;
+  --glass-rim-fade: 45%;
+}
+
+:root, [data-theme="light"] {
+  color-scheme: light;
+
+  --backdrop-top: #EBF1FE;
+  --backdrop-bottom: #F6F7FC;
+  --surface: #F0F4FD;
+  --surface-lowest: #FBFCFF;
+  --surface-low: #F6F9FE;
+  --surface-container: #EEF1F9;
+  --surface-high: #E7EBF4;
+  --surface-highest: #DFE4EE;
+
+  --text-primary: #1E232E;
+  --text-secondary: #4F5562;
+  --text-tertiary: #646974;
+  --text-disabled: #A1A5AC;
+  --outline: #7E838D;
+  --rule: #DCE0E8;
+  --shadow-ink: #0B152D;
+  --scrim: rgb(11 17 31 / 0.32);
+
+  --primary: #4B67B4;
+  --primary-pressed: #3D569D;
+  --on-primary: #FFFFFF;
+  --primary-container: #DEE8FF;
+  --on-primary-container: #213262;
+  --secondary: #545E6F;
+  --secondary-container: #E2E6F0;
+  --tertiary: #6B578F;
+  --brand-blue: #4D6BFE;
+
+  --user-bubble: #D9E4FD;
+  --on-user-bubble: #1E232E;
+
+  --glow-primary: rgb(171 195 252 / 0.42);   /* #ABC3FC */
+  --glow-secondary: rgb(213 203 235 / 0.38); /* #D5CBEB */
+
+  --success: #337250;
+  --warning: #936123;
+  --danger: #A54743;
+  --info: #2971A7;
+
+  --code-well-bg: #EDF0F6;
+  --code-well-header: #E7EBF3;
+  --code-well-border: #DBDEE5;
+  --code-line-number: #7D8088;
+
+  /* chrome 玻璃 */
+  --glass-chrome-fill: rgb(255 255 255 / 0.70);
+  --glass-chrome-fallback: rgb(251 252 255 / 0.96);
+  --glass-chrome-hairline: rgb(11 21 45 / 0.08);
+  --glass-chrome-rim: rgb(255 255 255 / 0.85);
+  --glass-chrome-saturation: 1.3;
+  --glass-chrome-shadow: 0 8px 24px rgb(11 21 45 / 0.08), 0 1px 3px rgb(11 21 45 / 0.05);
+
+  /* sheet 玻璃 */
+  --glass-sheet-fill: rgb(246 249 254 / 0.82);
+  --glass-sheet-fallback: #F6F9FE;
+  --glass-sheet-hairline: rgb(11 21 45 / 0.07);
+  --glass-sheet-rim: rgb(255 255 255 / 0.90);
+  --glass-sheet-saturation: 1.4;
+  --glass-sheet-shadow: 0 8px 32px rgb(11 21 45 / 0.10);
+
+  /* card */
+  --glass-card-fill: rgb(255 255 255 / 0.62);
+  --glass-card-fallback: rgb(255 255 255 / 0.72);
+  --glass-card-hairline: rgb(11 21 45 / 0.06);
+  --glass-card-rim: rgb(255 255 255 / 0.70);
+
+  /* pill */
+  --glass-pill-fill: rgb(255 255 255 / 0.55);
+  --glass-pill-fallback: rgb(255 255 255 / 0.66);
+  --glass-pill-hairline: rgb(11 21 45 / 0.07);
+  --glass-pill-rim: rgb(255 255 255 / 0.75);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --backdrop-top: #1D222C;
+  --backdrop-bottom: #1B1C23;
+  --surface: #1C1F28;
+  --surface-lowest: #14171E;
+  --surface-low: #232730;
+  --surface-container: #272C36;
+  --surface-high: #2D323C;
+  --surface-highest: #343944;
+
+  --text-primary: #E6E9F0;
+  --text-secondary: #B6BBC5;
+  --text-tertiary: #9A9EA9;
+  --text-disabled: #656971;
+  --outline: #737781;
+  --rule: #343841;
+  --shadow-ink: #03060D;
+  --scrim: rgb(0 0 0 / 0.48);
+
+  --primary: #97B1F0;
+  --primary-pressed: #859EDC;
+  --on-primary: #121C34;
+  --primary-container: #2E3C5F;
+  --on-primary-container: #D8E1F6;
+  --secondary: #B3BED2;
+  --secondary-container: rgb(255 255 255 / 0.09);
+  --tertiary: #BEAEDE;
+
+  --user-bubble: #293144;
+  --on-user-bubble: #E6E9F0;
+
+  --glow-primary: rgb(81 103 157 / 0.28);  /* #51679D */
+  --glow-secondary: rgb(81 71 101 / 0.24); /* #514765 */
+
+  --success: #8BCCA6;
+  --warning: #E6BD7C;
+  --danger: #E69089;
+  --info: #8CBDE8;
+
+  --code-well-bg: #14171E;
+  --code-well-header: #1A1E26;
+  --code-well-border: #2F333A;
+  --code-line-number: #71747D;
+
+  --glass-chrome-fill: rgb(41 46 57 / 0.72);
+  --glass-chrome-fallback: rgb(41 46 57 / 0.97);
+  --glass-chrome-hairline: rgb(255 255 255 / 0.09);
+  --glass-chrome-rim: rgb(255 255 255 / 0.12);
+  --glass-chrome-saturation: 1.2;
+  --glass-chrome-shadow: 0 8px 24px rgb(0 0 0 / 0.35), 0 1px 3px rgb(0 0 0 / 0.25);
+
+  --glass-sheet-fill: rgb(35 40 50 / 0.86);
+  --glass-sheet-fallback: #232832;
+  --glass-sheet-hairline: rgb(255 255 255 / 0.08);
+  --glass-sheet-rim: rgb(255 255 255 / 0.10);
+  --glass-sheet-saturation: 1.2;
+  --glass-sheet-shadow: 0 8px 32px rgb(0 0 0 / 0.40);
+
+  --glass-card-fill: rgb(255 255 255 / 0.05);
+  --glass-card-fallback: rgb(255 255 255 / 0.06);
+  --glass-card-hairline: rgb(255 255 255 / 0.07);
+  --glass-card-rim: rgb(255 255 255 / 0.06);
+
+  --glass-pill-fill: rgb(255 255 255 / 0.06);
+  --glass-pill-fallback: rgb(255 255 255 / 0.07);
+  --glass-pill-hairline: rgb(255 255 255 / 0.08);
+  --glass-pill-rim: rgb(255 255 255 / 0.08);
+}
+body {
+  background:
+    radial-gradient(circle 62vmax at 92% 0%, var(--glow-primary), transparent 100%),
+    radial-gradient(circle 55vmax at 0% 100%, var(--glow-secondary), transparent 100%),
+    linear-gradient(to bottom, var(--backdrop-top), var(--backdrop-bottom));
+  background-attachment: fixed;
+  color: var(--text-primary);
+  font: var(--text-body);
+}
+
+.glass-chrome {
+  position: relative;
+  background: var(--glass-chrome-fill);
+  -webkit-backdrop-filter: blur(var(--glass-chrome-blur)) saturate(var(--glass-chrome-saturation));
+  backdrop-filter: blur(var(--glass-chrome-blur)) saturate(var(--glass-chrome-saturation));
+  border-radius: var(--radius-pill);
+  /* 外投影：只在形状外可见；若阴影透进半透明内部，改用伪元素 + 裁剪 */
+  box-shadow: var(--glass-chrome-shadow);
+}
+.glass-chrome::after {            /* 发丝描边 */
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  border: var(--hairline-width) solid var(--glass-chrome-hairline);
+}
+.glass-chrome::before {           /* 顶边高光，向下 45% 处消失 */
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  padding: max(var(--hairline-width), 0.8px);
+  background: linear-gradient(to bottom, var(--glass-chrome-rim), transparent var(--glass-rim-fade));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass-chrome { background: var(--glass-chrome-fallback); backdrop-filter: none; }
+}

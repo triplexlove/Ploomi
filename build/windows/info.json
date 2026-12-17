@@ -1,0 +1,17 @@
+{
+	"fixed": {
+		"file_version": "0.2.0",
+		"product_version": "0.2.0"
+	},
+	"info": {
+		"0409": {
+			"FileVersion": "0.2.0",
+			"ProductVersion": "0.2.0",
+			"CompanyName": "triplexlove",
+			"FileDescription": "管理本地正在运行的开发服务",
+			"LegalCopyright": "(c) 2026, triplexlove",
+			"ProductName": "Ploomi",
+			"Comments": "菜单栏里的本地开发服务管理器"
+		}
+	}
+}

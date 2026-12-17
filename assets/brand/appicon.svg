@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EBF1FE"/><stop offset="1" stop-color="#F6F7FC"/></linearGradient>
+    <radialGradient id="g1" cx="0.92" cy="0" r="0.62"><stop offset="0" stop-color="#ABC3FC" stop-opacity="0.42"/><stop offset="1" stop-color="#ABC3FC" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0" cy="1" r="0.55"><stop offset="0" stop-color="#D5CBEB" stop-opacity="0.38"/><stop offset="1" stop-color="#D5CBEB" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="clip"><rect x="100" y="100" width="824" height="824" rx="186"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect x="100" y="100" width="824" height="824" fill="url(#bg)"/>
+    <rect x="100" y="100" width="824" height="824" fill="url(#g1)"/>
+    <rect x="100" y="100" width="824" height="824" fill="url(#g2)"/>
+    <circle cx="512" cy="512" r="272" fill="#fff" fill-opacity=".66"/>
+    <circle cx="512" cy="512" r="272" fill="none" stroke="url(#rim)" stroke-width="4"/>
+    <circle cx="512" cy="512" r="271" fill="none" stroke="#0B152D" stroke-opacity=".07" stroke-width="2"/>
+    <g transform="translate(312 305) scale(1)">
+      <!-- shadow -->
+      <ellipse cx="196" cy="386" rx="104" ry="14" fill="#0B152D" fill-opacity=".09"/>
+      <!-- tail -->
+      <path d="M 300 286 C 344 292 384 310 394 340 C 384 356 348 354 314 342 Z" fill="#5B8DEA" stroke="#16233F" stroke-width="18" stroke-linejoin="round"/>
+      <!-- feet -->
+      <path d="M 150 352 C 142 366 120 376 104 374 C 96 380 104 390 116 388 C 130 384 142 378 150 372 C 152 380 156 388 164 388 C 172 388 176 380 174 372 C 184 378 198 378 204 370 C 206 362 192 356 176 356 Z" fill="#F8C84A" stroke="#16233F" stroke-width="14" stroke-linejoin="round"/>
+      <path d="M 246 352 C 238 366 216 376 200 374 C 192 380 200 390 212 388 C 226 384 238 378 246 372 C 248 380 252 388 260 388 C 268 388 272 380 270 372 C 280 378 294 378 300 370 C 302 362 288 356 272 356 Z" fill="#F8C84A" stroke="#16233F" stroke-width="14" stroke-linejoin="round"/>
+      <!-- body -->
+      <path d="M 200 24 C 262 24 304 74 306 142 C 308 176 320 200 336 226 C 368 278 358 330 300 344 C 270 351 232 354 200 354 C 168 354 130 351 100 344 C 42 330 32 278 64 226 C 80 200 92 176 94 142 C 96 74 138 24 200 24 Z" fill="#FFF8E8" stroke="#16233F" stroke-width="18" stroke-linejoin="round"/>
+      <!-- cheeks -->
+      <circle cx="124" cy="188" r="21" fill="#F8A9A4"/>
+      <circle cx="276" cy="188" r="21" fill="#F8A9A4"/>
+      <!-- eyes -->
+      <ellipse cx="162" cy="142" rx="12" ry="19" fill="#16233F"/>
+      <ellipse cx="238" cy="142" rx="12" ry="19" fill="#16233F"/>
+      <!-- beak -->
+      <path d="M 181 164 C 186 155 214 155 219 164 C 221 178 212 192 200 194 C 188 192 179 178 181 164 Z" fill="#F8C84A" stroke="#16233F" stroke-width="11" stroke-linejoin="round"/>
+      <!-- wing -->
+      <path d="M 268 214 C 318 226 350 264 346 306 C 344 328 320 338 298 324 C 274 308 258 262 258 228 C 258 218 262 212 268 214 Z" fill="#5B8DEA" stroke="#16233F" stroke-width="18" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <rect x="101" y="101" width="822" height="822" rx="185" fill="none" stroke="#0B152D" stroke-opacity=".09" stroke-width="2"/>
+</svg>

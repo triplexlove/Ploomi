@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=Ploomi
+Comment=管理本地正在运行的开发服务
+# The Exec line includes %u to pass the URL to the application
+Exec=/usr/local/bin/Ploomi %u
+Terminal=false
+Type=Application
+Icon=Ploomi
+Categories=Utility;
+StartupWMClass=Ploomi
+
+ 

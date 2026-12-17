@@ -1,0 +1,113 @@
+{
+  "excludedExecutablePrefixes": [
+    "/System/",
+    "/Applications/",
+    "/Library/",
+    "/usr/libexec/",
+    "/usr/sbin/",
+    "/sbin/"
+  ],
+  "excludedHomePrefixes": [
+    "Library/"
+  ],
+  "nonWebProcessNames": [
+    "postgres",
+    "postmaster",
+    "redis-server",
+    "mysqld",
+    "mariadbd",
+    "mongod",
+    "memcached"
+  ],
+  "aiAgentProcessNames": [
+    "zcode-cli",
+    "opencode",
+    "claude",
+    "codex",
+    "cursor-agent"
+  ],
+  "projectMarkers": [
+    "package.json",
+    "go.mod",
+    "pyproject.toml",
+    "requirements.txt",
+    "Cargo.toml",
+    "pom.xml",
+    "composer.json",
+    "Gemfile",
+    "Package.swift",
+    "docker-compose.yml",
+    "docker-compose.yaml",
+    "compose.yml",
+    "compose.yaml",
+    "build.gradle",
+    "build.gradle.kts",
+    "setup.py",
+    "mix.exs",
+    "pubspec.yaml"
+  ],
+  "frameworks": [
+    {
+      "name": "Vite",
+      "isFrontend": true,
+      "commandTokens": ["vite"],
+      "responseHints": ["/@vite/client"],
+      "dependencies": ["vite"]
+    },
+    {
+      "name": "Next.js",
+      "isFrontend": true,
+      "commandTokens": ["next"],
+      "responseHints": ["__next"],
+      "dependencies": ["next"]
+    },
+    {
+      "name": "Nuxt",
+      "isFrontend": true,
+      "commandTokens": ["nuxt"],
+      "responseHints": ["__nuxt"],
+      "dependencies": ["nuxt"]
+    },
+    {
+      "name": "Astro",
+      "isFrontend": true,
+      "commandTokens": ["astro"],
+      "responseHints": ["astro-island"],
+      "dependencies": ["astro"]
+    },
+    {
+      "name": "SvelteKit",
+      "isFrontend": true,
+      "commandTokens": ["svelte-kit"],
+      "responseHints": ["__sveltekit"],
+      "dependencies": ["@sveltejs/kit"]
+    },
+    {
+      "name": "Create React App",
+      "isFrontend": true,
+      "commandTokens": ["react-scripts"],
+      "responseHints": ["react-error-overlay"],
+      "dependencies": ["react-scripts"]
+    },
+    {
+      "name": "Vue CLI",
+      "isFrontend": true,
+      "commandTokens": ["vue-cli-service"],
+      "responseHints": [],
+      "dependencies": ["@vue/cli-service"]
+    }
+  ],
+  "runtimeNames": {
+    "node": "Node",
+    "bun": "Bun",
+    "deno": "Deno",
+    "python": "Python",
+    "python3": "Python",
+    "ruby": "Ruby",
+    "php": "PHP",
+    "java": "Java",
+    "go": "Go"
+  },
+  "maxProjectRootLevels": 6,
+  "maxAncestorLevels": 16
+}
